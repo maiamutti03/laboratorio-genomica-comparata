@@ -8,7 +8,7 @@ questa è la repository del corso :)
  fastqc/home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/00_data/00_reads/SRR11672503_1.fastq.gz 
   
 ` ` ` bash
-# comando per fare il quality control delle raw sequenziate (2)
+# comando per fare il quality control delle raw sequenziate 2
 fastqc/home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/00_data/00_reads/SRR11672503_2.fastq.gz
 
 ` ` ` phyton 
