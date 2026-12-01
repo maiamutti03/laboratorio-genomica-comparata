@@ -5,11 +5,11 @@ questa è la repository del corso :)
 
  ` ` ` bash
  # comando per il quality control delle raw reads appena sequenziate 1
- /home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/00_data/00_reads/SRR11672503_1.fastq.gz 
+ fastqc/home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/00_data/00_reads/SRR11672503_1.fastq.gz 
   
 ` ` ` bash
 # comando per fare il quality control delle raw sequenziate (2)
-/home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/00_data/00_reads/SRR11672503_2.fastq.gz
+fastqc/home/PERSONALE/mirko.martini3/Lab_CompGeno/00_practice/00_data/00_reads/SRR11672503_2.fastq.gz
 
 ` ` ` phyton 
 # Trim reads in a sliding window approach
