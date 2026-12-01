@@ -1,7 +1,7 @@
 # Laboratorio genomica comparata
 questa è la repository del corso :)
 
-# titoli: Kmer based survey
+# Kmer based survey
 
  ` ` ` bash
  # comando per fare il quality control delle raw sequenziate (1)
