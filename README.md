@@ -1,5 +1,6 @@
-# lab-genom-comp
+# Laboratorio genomica comparata
 questa è la repository del corso :)
+
 # titoli: Kmer based survey
 
  ` ` ` bash
